@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.json
+
+browser-profile/
+page.html
+screenshot.png
